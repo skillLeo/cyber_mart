@@ -3,7 +3,7 @@
 <head>
     <base href="/public">
     <meta charset="utf-8">
-    <title>{{$product->title}} - CyberMart</title>
+    <title>{{$product->title}} - TetAnnonces</title>
     <meta http-equiv="x-ua-compatible" content="ie=edge">
     <meta name="description" content="{{$product->description}}">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -212,9 +212,9 @@
                                     <!-- Prix -->
                                     <div class="clearfix product-price-cover mb-20">
                                         <div class="product-price primary-color">
-                                            <ins><span class="text-brand" style="font-size: 32px;">${{number_format($product->discount_price, 2)}}</span></ins>
+                                            <ins><span class="text-brand" style="font-size: 32px;">€{{number_format($product->discount_price, 2)}}</span></ins>
                                             @if($product->price > $product->discount_price)
-                                                <ins><span class="old-price font-md ml-15">${{number_format($product->price, 2)}}</span></ins>
+                                                <ins><span class="old-price font-md ml-15">€{{number_format($product->price, 2)}}</span></ins>
                                                 @php
                                                     $discount = (($product->price - $product->discount_price) / $product->price) * 100;
                                                 @endphp

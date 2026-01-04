@@ -43,11 +43,11 @@
                                         <tbody>
                                             @forelse($products as $product)
                                             <tr>
-                                                <td><img src="products_images/{{$product->image}}" alt="image" /></td>
+                                                <td><img src="/products_images/{{$product->image}}" alt="image" /></td>
                                                 <td>{{$product->title}}</td>
                                                 <td>{{$product->seller->name}}</td>
                                                 <td>{{$product->category}}</td>
-                                                <td class="text-success">${{$product->discount_price}}</td>
+                                                <td class="text-success">€{{$product->discount_price}}</td>
                                                 <td>{{$product->quantity}}</td>
                                                 <td>
                                                     @if($product->status == 'approved')

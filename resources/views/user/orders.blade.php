@@ -3,7 +3,7 @@
 
 <head>
     <meta charset="utf-8">
-    <title>CyberMart | Mes commandes</title>
+    <title>TetAnnonces | Mes commandes</title>
     <meta http-equiv="x-ua-compatible" content="ie=edge">
     <meta name="description" content="">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -66,7 +66,7 @@
                                         @foreach ($orderData as $order)
                                             <tr>
                                                 <td class="image product-thumbnail">
-                                                    <img src="products_images/{{$order->image}}" alt="product_image">
+                                                    <img src="/products_images/{{$order->image}}" alt="product_image">
                                                 </td>
 
                                                 <td>
@@ -154,7 +154,7 @@
                                         @foreach ($past_orders as $order)
                                             <tr>
                                                 <td class="image product-thumbnail">
-                                                    <img src="products_images/{{$order->image}}" alt="product_image">
+                                                    <img src="/products_images/{{$order->image}}" alt="product_image">
                                                 </td>
 
                                                 <td>

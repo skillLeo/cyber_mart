@@ -49,7 +49,7 @@
                                 <div class="card-body">
                                     <img src="/admin/assets/images/dashboard/circle.svg" class="card-img-absolute" alt="circle-image" />
                                     <h4 class="font-weight-normal mb-3">Revenus <i class="mdi mdi-cash mdi-24px float-right"></i></h4>
-                                    <h2 class="mb-5">${{number_format($revenue, 2)}}</h2>
+                                    <h2 class="mb-5">€{{number_format($revenue, 2)}}</h2>
                                     <h6 class="card-text">Gains totaux</h6>
                                 </div>
                             </div>

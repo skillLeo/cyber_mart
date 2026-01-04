@@ -90,7 +90,7 @@
                                                     <li>
                                                         <div class="shopping-cart-img">
                                                             <a href="{{ url('product_details', $cart->product_id) }}">
-                                                                <img alt="Image du produit" src="products_images/{{ $cart->image }}">
+                                                                <img alt="Image du produit" src="/products_images/{{ $cart->image }}">
                                                             </a>
                                                         </div>
 
@@ -102,7 +102,7 @@
                                                             </h4>
                                                             <h4>
                                                                 <span>{{ $cart->quantity }} × </span>
-                                                                ${{ number_format(($cart->price / max(1, $cart->quantity)), 2) }}
+                                                                €{{ number_format(($cart->price / max(1, $cart->quantity)), 2) }}
                                                             </h4>
                                                         </div>
 
@@ -117,7 +117,7 @@
 
                                             <div class="shopping-cart-footer">
                                                 <div class="shopping-cart-total">
-                                                    <h4>Total <span>${{ number_format($totalPrice, 2) }}</span></h4>
+                                                    <h4>Total <span>€{{ number_format($totalPrice, 2) }}</span></h4>
                                                 </div>
                                                 <div class="shopping-cart-button">
                                                     <a href="{{ route('user.cart') }}" class="outline">Voir le panier</a>
@@ -190,7 +190,7 @@
                 </div>
 
                 <div class="hotline d-none d-lg-block">
-                    <p><i class="fi-rs-smartphone"></i><span>Numéro gratuit</span> +33 1 84 25 36 78</p>
+                    <p><i class="fi-rs-smartphone"></i><span>Numéro gratuit</span> +33626737777</p>
                 </div>
             </div>
         </div>

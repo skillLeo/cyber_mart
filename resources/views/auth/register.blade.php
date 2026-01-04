@@ -3,7 +3,7 @@
 <html class="no-js" lang="fr">
 <head>
     <meta charset="utf-8">
-    <title>CyberMart | Inscription</title>
+    <title>TetAnnonces | Inscription</title>
     <meta http-equiv="x-ua-compatible" content="ie=edge">
     <meta name="description" content="">
     <meta name="viewport" content="width=device-width, initial-scale=1">

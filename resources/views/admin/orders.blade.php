@@ -47,7 +47,7 @@
                                                     <td>{{$order->buyer->name}}</td>
                                                     <td>{{$order->seller->name}}</td>
                                                     <td>{{$order->product_title}} ({{$order->quantity}})</td>
-                                                    <td>${{$order->price}}</td>
+                                                    <td>€{{$order->price}}</td>
                                                     <td>
                                                         <form action="{{route('admin.update_order', $order->id)}}" method="POST" style="display: inline-block;">
                                                             @csrf

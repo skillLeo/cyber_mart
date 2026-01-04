@@ -145,7 +145,7 @@
         <div class="product-details">
             <p><span class="label">Produit :</span> {{$order->product_title}}</p>
             <p><span class="label">Quantité :</span> {{$order->quantity}}</p>
-            <p><span class="label">Prix unitaire :</span> ${{number_format($order->price / $order->quantity, 2)}}</p>
+            <p><span class="label">Prix unitaire :</span> €{{number_format($order->price / $order->quantity, 2)}}</p>
             <p><span class="label">Statut de livraison :</span> 
                 <span class="status-badge status-{{$order->delivery_status}}">
                     {{ucfirst($order->delivery_status)}}
@@ -160,7 +160,7 @@
     <div class="total-section">
         <div class="total-row">
             <span>Sous-total :</span>
-            <span>${{number_format($order->price, 2)}}</span>
+            <span>€{{number_format($order->price, 2)}}</span>
         </div>
         <div class="total-row">
             <span>Taxe (0%) :</span>
@@ -168,7 +168,7 @@
         </div>
         <div class="total-row grand-total">
             <span>Montant total :</span>
-            <span>${{number_format($order->price, 2)}}</span>
+            <span>€{{number_format($order->price, 2)}}</span>
         </div>
     </div>
 

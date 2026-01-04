@@ -11,13 +11,13 @@
                         <h5 class="mt-20 mb-10 fw-600 text-grey-4 wow fadeIn animated">Contact</h5>
 
                         <p class="wow fadeIn animated">
-                            <strong>Adresse :</strong> 25 Rue de Rivoli, 75004 Paris, France
+                            <strong>Adresse :</strong> 2 Rue Françoise Dolto, 76000
                         </p>
                         <p class="wow fadeIn animated">
-                            <strong>Téléphone :</strong> +33 1 84 25 36 78
+                            <strong>Téléphone :</strong> +33626737777
                         </p>
                         <p class="wow fadeIn animated">
-                            <strong>Email :</strong> contact@cybermart.fr
+                            <strong>Email :</strong> ayoub.mharek@univ-rouen.fr
                         </p>
 
                         <h5 class="mb-10 mt-30 fw-600 text-grey-4 wow fadeIn animated">Suivez-nous</h5>
@@ -78,7 +78,7 @@
             </div>
             <div class="col-lg-6">
                 <p class="text-lg-end text-start font-sm text-muted mb-0">
-                    &copy; <strong class="text-brand">CyberMart</strong> Tous droits réservés
+                    &copy; <strong class="text-brand">TetAnnonces</strong> Tous droits réservés
                 </p>
             </div>
         </div>

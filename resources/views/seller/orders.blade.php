@@ -46,7 +46,7 @@
                                                     <td>{{$order->buyer->name}}</td>
                                                     <td>{{$order->phone}}</td>
                                                     <td>{{$order->quantity}}</td>
-                                                    <td class="text-success">${{$order->price}}</td>
+                                                    <td class="text-success">€{{$order->price}}</td>
                                                     <td>
                                                         @if($order->delivery_status == 'pending')
                                                             <span class="badge badge-warning">En attente</span>

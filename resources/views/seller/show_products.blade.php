@@ -47,7 +47,7 @@
                                                 </td>
                                                 <td>{{$product->title}}</td>
                                                 <td>{{$product->category}}</td>
-                                                <td class="text-success">${{$product->discount_price}}</td>
+                                                <td class="text-success">€{{$product->discount_price}}</td>
                                                 <td>
                                                     <span class="badge badge-{{$product->quantity > 0 ? 'success' : 'danger'}}">
                                                         {{$product->quantity}}

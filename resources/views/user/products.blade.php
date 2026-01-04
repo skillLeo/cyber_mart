@@ -249,9 +249,9 @@
                                     </div>
                                     <h2><a href="{{url('product_details', $product->id)}}">{{$product->title}}</a></h2>
                                     <div class="product-price">
-                                        <span>${{number_format($product->discount_price, 2)}}</span>
+                                        <span>€{{number_format($product->discount_price, 2)}}</span>
                                         @if($product->price > $product->discount_price)
-                                            <span class="old-price">${{number_format($product->price, 2)}}</span>
+                                            <span class="old-price">€{{number_format($product->price, 2)}}</span>
                                         @endif
                                     </div>
                                     <div class="product-action-1 show">
@@ -302,8 +302,8 @@
                                                     <span><span>90%</span></span>
                                                 </div>
                                                 <div class="product-price">
-                                                    <span>${{number_format($product->discount_price, 2)}}</span>
-                                                    <span class="old-price">${{number_format($product->price, 2)}}</span>
+                                                    <span>€{{number_format($product->discount_price, 2)}}</span>
+                                                    <span class="old-price">€{{number_format($product->price, 2)}}</span>
                                                 </div>
                                                 <div class="product-action-1 show">
                                                     <a href="{{url('product_details', $product->id)}}" aria-label="Ajouter au panier" class="action-btn hover-up"><i class="fi-rs-shopping-bag-add"></i></a>
